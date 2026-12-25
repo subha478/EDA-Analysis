@@ -9,7 +9,7 @@ This project performs Exploratory Data Analysis (EDA) on the FIFA 21 player data
 
 ## Dataset
 - Dataset: FIFA 21 Players
-- File: `players_21.csv`
+- File: 'players_21.csv'
 - Total Records: 18,944 players
 - Total Features: 106 columns
 
