@@ -45,4 +45,4 @@ This project performs Exploratory Data Analysis (EDA) on the FIFA 21 player data
 This project demonstrates the use of Python libraries and data analysis techniques to explore FIFA 21 player statistics, discover patterns, and generate meaningful insights.
 
 ## Author
-AI & Data Science Student
+Subhashini J
